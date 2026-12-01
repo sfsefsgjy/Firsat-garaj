@@ -1,0 +1,10 @@
+{
+  "name": "Fırsat Garaj",
+  "short_name": "Fırsat Garaj",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d0f10",
+  "theme_color": "#101214",
+  "description": "Araç fırsat takip ve analiz platformu",
+  "icons": []
+}
